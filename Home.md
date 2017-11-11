@@ -1,3 +1,3 @@
-# Reference stuffs
+# Reference stuff
 - https://thangchung.agilecrm.com/login
-- squidex.io
+- https://squidex.io
