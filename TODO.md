@@ -1,12 +1,13 @@
 # Project structure
 
 - Framework
-  - CQRS module
-  - Entities module
-  - Data module
+  - CQRS module (base classes and contracts)
+  - Entities module (base classes and contracts)
 - Modules
   - MVC Core module
+  - Identity module
   - Comm module (SMS, Email tasks)
+  - Data module (migration)
 - CRM
   - Common module
   - Customer module
