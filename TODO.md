@@ -8,9 +8,12 @@
   - Identity module
   - Comm module (SMS, Email tasks)
   - Data module (migration)
+  - Setup 
 - CRM
   - Common module
   - Customer module
 - Hosts
   - WebApp (JavaScriptServices + Web API & Swagger UI + Auth Serv) - Use MySQL for storage
+
+- **Startup in each module**
   
