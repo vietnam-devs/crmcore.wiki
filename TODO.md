@@ -15,5 +15,6 @@
 - Hosts
   - WebApp (JavaScriptServices + Web API & Swagger UI + Auth Serv) - Use MySQL for storage
 
-- **Startup in each module**
+- **Startup in each module** (anh Phuong)
+- **Move extension into MVC Core module** (Thang)
   
