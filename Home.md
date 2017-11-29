@@ -1,5 +1,5 @@
 # Reference stuff
-- http://demo.fatfreecrm.com <- very basic and enough features
+- http://demo.fatfreecrm.com (aaron/aaron) <- very basic and enough features
 - https://thangchung.agilecrm.com/login
 - https://squidex.io
 
