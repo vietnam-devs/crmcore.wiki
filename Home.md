@@ -1,6 +1,7 @@
 # Reference stuff
 - http://demo.fatfreecrm.com (aaron/aaron) <- very basic and enough features
 - http://demo.zurmo.com (super/super or jim/jim) <- Social CRM (workflow in administration panel very cool)
+- https://demo.dolibarr.org <- The dashboard for summary stats is very good
 - https://thangchung.agilecrm.com/login
 - https://squidex.io
 - https://www.bitrix24.com
