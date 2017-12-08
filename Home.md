@@ -3,6 +3,7 @@
 - http://demo.zurmo.com (super/super or jim/jim) <- Social CRM (workflow in administration panel very cool)
 - https://thangchung.agilecrm.com/login
 - https://squidex.io
+- https://www.bitrix24.com
 
 # UI references
 - [modular-admin-v2](https://modularcode.io/modular-admin-html-demo)
