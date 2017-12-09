@@ -1,3 +1,5 @@
+- **Calendar**: It might be good if we have a calendar module, then the end-user just simply click on the calendar and create a task/call/meeting in there. We can use [react-big-calendar](https://github.com/intljusticemission/react-big-calendar) to implement it. An example can be found at https://nt.espocloud.com/#Calendar 
+
 - CRM 2018
 
 ![](https://cdn-images-1.medium.com/max/1000/1*jh3z9oeuhO0dwnbOBym3eQ.png)
