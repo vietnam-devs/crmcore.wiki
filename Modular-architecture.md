@@ -9,7 +9,7 @@ We have 3 levels of module as following
   - CRMCore.Module.Identity
   - CRMCore.Module.Migration
   - CRMCore.Module.CustomCollection
-- Application module
+- Application module (composite Core and Support modules)
   - CRMCore.Module.Common
   - CRMCore.Module.Task
   - CRMCore.Module.Contact
