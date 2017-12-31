@@ -1,9 +1,3 @@
-Levels of deployment and implementation
-
-![](https://dzone.com/storage/rc-covers/13440-thumb.png)
-
-Reference to [Patterns of Modular Architecture](https://dzone.com/refcardz/patterns-modular-architecture)
-
 We have 4 levels of module as following
 
 - Base module
@@ -32,4 +26,10 @@ We have 4 levels of module as following
   - CRMCore.Module.Spa
 
 App mod -> Core mod -> |  
-  |-> Support mod   -> | Base mod
+|-> Support mod ______ -> | Base mod
+
+Levels of deployment and implementation
+
+![](https://dzone.com/storage/rc-covers/13440-thumb.png)
+
+Reference to [Patterns of Modular Architecture](https://dzone.com/refcardz/patterns-modular-architecture)
